@@ -18,5 +18,6 @@
         * A further updated version of Glucose/MiniSAT
 * Not Competing
     * Z3
-    * MiniSAT
     * ManySAT
+    * MiniSAT
+        * Though older and generally slower, could perform better on certain cases because it doesn't use modern techniques/heuristics, e.g. automatically restarting after a specified amount of time
