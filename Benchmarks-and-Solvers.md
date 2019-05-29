@@ -2,6 +2,7 @@
 [Downloads](https://baldur.iti.kit.edu/sat-competition-2017/benchmarks/)
 * Main track from the SAT Competition 2017 Benchmarks
     * Used by solvers in the Main, Parallel, and NoLimit tracks
+* Also see the [UBC SATLIB](https://www.cs.ubc.ca/~hoos/SATLIB/benchm.html) page for some smaller benchmark sets
 
 ## Solvers
 [Downloads](https://baldur.iti.kit.edu/sat-competition-2017/solvers/)
